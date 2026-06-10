@@ -1,0 +1,43 @@
+
+{
+    "loginUsername":"Admin",
+    "loginPassword":"admin123",
+    "saucedemousername":"standard_user",
+    "saucedemopassword":"secret_sauce",
+    "userRoleValue":"Admin",
+    "empNameText":"Ranga Akunuri",
+    "statusValue":"Enabled",
+    "addUserNameText":"Lakshmanan",
+    "addPasswordText":"Laksh@123",
+    "addConfirmPasswordText":"Laksh@123",
+    "searchUserName":"Admin",
+    "userRole":"Admin",
+    "empname":"Orange Test",
+    "fname":"Harshini",
+    "mname":"Anand",
+    "lname":"Malar",
+    "searchstatus":"Enabled",
+    "recruitment": {
+        "firstName": "Laksh",
+        "lastName": "Jey",
+        "vacancy": "Sales Representative",
+        "email": "lakshmanan@gmail.com",
+        "contact": "9638527410",
+        "keywords": "neural",
+        "applicationDay": "3",
+        "notes": "dhdjtdtyydhg jgjffuyfyufy",
+        "resumePath": "AddEmployeeObject.png",
+        "attachmentPath": "Screenshot 2026-05-22 201957.png"
+    },
+    "myInfo": {
+        "firstName": "Lakshmanan",
+        "middleName": "jey",
+        "lastName": "siva",
+        "otherId": "123456",
+        "nationality": "Dutch",
+        "maritalStatus": "Married",
+        "dateOfBirthDay": "2",
+        "gender": "Male",
+        "bloodType": "A-"
+    }
+}
